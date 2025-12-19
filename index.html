@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>СВЕТ — фотостудия</title>
+  <meta name="description" content="Фотосессии в студии и на выезде, аренда оборудования. Тёплая атмосфера, мягкий свет, аккуратная ретушь." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="На главную">
+        <img class="brand__logo" src="./assets/logo.jpg" alt="Логотип СВЕТ" onerror="this.style.display='none'">
+        <span class="brand__name">СВЕТ</span>
+      </a>
+
+      <nav class="nav" aria-label="Основное меню">
+        <a class="nav__link" href="#services">Услуги</a>
+        <a class="nav__link" href="#portfolio">Портфолио</a>
+        <a class="nav__link" href="#prices">Цены</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="btn btn--small" href="#contacts">Записаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile" id="mobileMenu" hidden>
+      <div class="container mobile__inner">
+        <a class="mobile__link" href="#services">Услуги</a>
+        <a class="mobile__link" href="#portfolio">Портфолио</a>
+        <a class="mobile__link" href="#prices">Цены</a>
+        <a class="mobile__link" href="#contacts">Контакты</a>
+        <a class="btn" href="#contacts">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1>Фотостудия, где кадр выглядит мягко и живо</h1>
+          <p class="lead">
+            Студийные съёмки, выездные фотосессии и аренда оборудования.
+            Помогаем с идеей, позированием и подбором образа.
+          </p>
+          <div class="hero__cta">
+            <a class="btn" href="#services">Смотреть услуги</a>
+            <a class="btn btn--ghost" href="#portfolio">Портфолио</a>
+          </div>
+
+          <ul class="hero__facts" aria-label="Ключевые преимущества">
+            <li>Мягкие схемы света и естественные оттенки кожи</li>
+            <li>Уютная студия для портретов, семейных и контент-съёмок</li>
+            <li>Быстрая выдача готовых кадров</li>
+          </ul>
+        </div>
+
+        <div class="hero__card" aria-label="Карточка с быстрыми контактами">
+          <h2 class="hero__cardTitle">Быстрая запись</h2>
+          <p class="muted">Ответим и подтвердим слот.</p>
+
+          <div class="contactChips">
+            <a class="chip" href="tel:+70000000000">+7 (000) 000‑00‑00</a>
+            <a class="chip" href="https://t.me/yourstudio" target="_blank" rel="noopener">Telegram</a>
+            <a class="chip" href="mailto:hello@yourstudio.ru">hello@yourstudio.ru</a>
+          </div>
+
+          <div class="divider"></div>
+
+          <p class="small muted">
+            Ростов‑на‑Дону • по записи
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2>Услуги</h2>
+          <p class="muted">Три основных направления — можно собрать пакет под задачу.</p>
+        </div>
+
+        <div class="grid3">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">📷</div>
+            <h3>Фотосессии в студии</h3>
+            <p class="muted">
+              Портреты, семейные, love story, контент для брендов.
+              Свет ставим под ваш стиль: мягко, контрастно или «как дневной».
+            </p>
+            <ul class="list">
+              <li>Помощь с позированием</li>
+              <li>Ретушь и цвет в пастельной гамме</li>
+              <li>Готовность в оговоренные сроки</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🚗</div>
+            <h3>Фотосессии на выезде</h3>
+            <p class="muted">
+              Улица, интерьер, кафе, производство, мероприятия.
+              Привезём свет и соберём сцену на месте.
+            </p>
+            <ul class="list">
+              <li>Подбор локации и тайминга</li>
+              <li>Съёмка в любой погоде</li>
+              <li>Возможна команда (визаж/стилист)</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">💡</div>
+            <h3>Аренда оборудования</h3>
+            <p class="muted">
+              Свет, стойки, модификаторы, фон — для вашей съёмки.
+              Можно арендовать с ассистентом или без.
+            </p>
+            <ul class="list">
+              <li>Почасовая / суточная аренда</li>
+              <li>Проверка перед выдачей</li>
+              <li>Инструктаж по использованию</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="portfolio">
+      <div class="container">
+        <div class="section__head">
+          <h2>Портфолио</h2>
+        </div>
+
+        <div class="masonry">
+            <figure class="ph ph--tall">
+                <img src="./assets/portret.jpg" alt="Студийный портрет" loading="lazy">
+                <span>Портрет</span>
+            </figure>
+            <figure class="ph ph--wide">
+                <img src="./assets/content.png" alt="Студийный портрет" loading="lazy">
+                <span>Контент</span>
+            </figure>
+            <figure class="ph ph--wide">
+                <img src="./assets/family.jpg" alt="Студийный портрет" loading="lazy">
+                <span>Семейная</span>
+            </figure>
+            <figure class="ph ph--tall">
+                <img src="./assets/lovestory.jpg" alt="Студийный портрет" loading="lazy">
+                <span>Love story</span>
+            </figure>
+            <figure class="ph ph--tall">
+                <img src="./assets/ride.jpg" alt="Студийный портрет" loading="lazy">
+                <span>Выезд</span>
+            </figure>
+            <figure class="ph ph--wide">
+                <img src="./assets/brand.jpg" alt="Студийный портрет" loading="lazy">
+                <span>Бренд</span>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <h2>Цены</h2>
+        </div>
+        <div class="grid3">
+          <article class="price">
+            <h3>Студия</h3>
+            <p class="price__value">от 6 000 ₽</p>
+            <ul class="list">
+              <li>60 минут</li>
+              <li>10 фото в ретуши</li>
+              <li>Все удачные кадры в цветокоре</li>
+            </ul>
+          </article>
+
+          <article class="price price--featured">
+            <h3>Выезд</h3>
+            <p class="price__value">от 9 000 ₽</p>
+            <ul class="list">
+              <li>60–90 минут</li>
+              <li>15 фото в ретуши</li>
+              <li>Свет по ситуации</li>
+            </ul>
+          </article>
+
+          <article class="price">
+            <h3>Оборудование</h3>
+            <p class="price__value">от 700 ₽/час</p>
+            <ul class="list">
+              <li>Фон/стойки/модификаторы</li>
+              <li>Проверка и инструктаж</li>
+              <li>Залог по договорённости</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="note">
+          <p class="muted small">
+            Для спецефических заказов цена может обсуждатся отдельно с менеджером!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <h2>Контакты</h2>
+          <p class="muted">Оставьте заявку — ответим и уточним детали.</p>
+        </div>
+
+        <div class="contactGrid">
+          <form class="form" id="leadForm">
+            <label>
+              Имя
+              <input name="name" placeholder="Как к вам обращаться" autocomplete="name" required />
+            </label>
+
+            <label>
+              Телефон / Telegram
+              <input name="contact" placeholder="+7… или @username" required />
+            </label>
+
+            <label>
+              Что снимаем?
+              <select name="service">
+                <option>Фотосессия в студии</option>
+                <option>Фотосессия на выезде</option>
+                <option>Аренда оборудования</option>
+              </select>
+            </label>
+
+            <label>
+              Комментарий
+              <textarea name="comment" rows="4" placeholder="Дата, стиль, референсы, количество людей…"></textarea>
+            </label>
+
+            <button class="btn" type="submit">Отправить</button>
+          </form>
+
+          <aside class="aside">
+            <div class="aside__card">
+              <h3>Связаться напрямую</h3>
+              <div class="stack">
+                <a class="row" href="tel:+70000000000">
+                  <span class="dot" aria-hidden="true"></span>
+                  <span>+7 (000) 000‑00‑00</span>
+                </a>
+                <a class="row" href="mailto:hello@yourstudio.ru">
+                  <span class="dot" aria-hidden="true"></span>
+                  <span>hello@yourstudio.ru</span>
+                </a>
+                <a class="row" href="https://t.me/yourstudio" target="_blank" rel="noopener">
+                  <span class="dot" aria-hidden="true"></span>
+                  <span>Telegram: @yourstudio</span>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="small muted">© <span id="year"></span> Фотостудия «СВЕТ». Все права незащищены т.к такой студии не сцществует.</p>
+      <a class="small link" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
